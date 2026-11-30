@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  Senior product and operations leader — 15+ years of P&amp;L turnarounds, PMO leadership and<br>
-  strategic portfolios in retail energy — now building the tooling that checks<br>
-  whether AI systems are telling the truth about themselves.
+  Operations × AI leader — 15+ years of P&amp;L turnarounds, PMO leadership and<br>
+  strategic portfolios in retail energy — now full-time building AI products, including<br>
+  <a href="https://briopost.com">Briopost</a>, and the tooling that checks whether AI systems tell the truth about themselves.
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ---
 
-## Five projects. One rule.
+## Six projects. One rule.
 
 Each of these began the same way. A tool reported a result, and the result was not true.
 
@@ -30,25 +30,45 @@ Each of these began the same way. A tool reported a result, and the result was n
 |---|---|---|
 | **[claude-codex-bridge](https://github.com/AndrewAvery7/claude-codex-bridge)** | Transfer failed. | The transfer had **succeeded**. Codex writes ledger paths with the Windows `\\?\` extended-length prefix; the lookup compared them against `realpathSync` output, which does not carry it. Two spellings of the same path, never equal. |
 | **[claude-markitdown-hook](https://github.com/AndrewAvery7/claude-markitdown-hook)** | Conversion succeeded. Exit code 0. | **Nothing had been extracted.** An image-only PDF has no text layer, so the converter writes an empty file and exits clean. Hand that to a model and it will tell you, with total confidence, that your document is blank. |
-| **[PromptSpend](https://github.com/AndrewAvery7/promptspend)** | 70 prices, all confirmed this morning. | Twelve of them carried a confirmation date **one day after** the verification that supposedly produced it. A price cannot be confirmed tomorrow. The catalogue was describing work that had never happened. |
+| **[PromptSpend](https://github.com/AndrewAvery7/promptspend)** | 70 prices, all confirmed this morning. | Twelve of them carried a confirmation date **one day after** the verification that supposedly produced it. A price cannot be confirmed tomorrow. The catalog was describing work that had never happened. |
 | **[Ground Truth](https://github.com/AndrewAvery7/ground-truth)** | Job-alert emails: open roles, apply now. | Of **1,577** listings read in three days, **40** were already closed and **14** had no real posting behind them. The aggregators were still advertising both. |
 | **[Vialmetry](https://vialmetry.app)** | Reminder time saved. Reminders working. | Typing `9:00` instead of `09:00` worked for reminders, but quietly broke the whole bundle check, so every backup, restore and cloud copy would have failed. My own audit caught it before release; it is fixed and tested. |
+| **[Briopost](https://briopost.com)** | Email-report setup script finished cleanly. | It had **replaced** rather than added. The mail service keeps one address list per event for the whole domain, so the update quietly removed the customer site's and staging's delivery webhooks, and their bounce and unsubscribe reports stopped arriving. Caught the next day and repaired; the script now only ever adds. |
 
-The first two were other people's software. The last three were mine, which is the harder version of the same discipline.
+The first two were other people's software. The last four were mine, which is the harder version of the same discipline.
 
 ---
+
+### [Briopost](https://briopost.com) — a LinkedIn post studio that asks before it acts
+
+Founded in October 2026; open beta since 22 November. Briopost drafts LinkedIn posts and carousels with Claude,
+with brand kits, scheduling, team workspaces, an API and an MCP server, so an AI assistant can plan a week of posts
+too. The rule is the same one as everything else on this page: nothing happens on someone's behalf without a
+visible, deliberate step.
+
+- **Nothing posts to LinkedIn without the user's per-post confirmation.** A connected AI assistant can draft and
+  schedule; it can never publish.
+- **Every AI action shows its approximate cost before it runs**, against a monthly credit allowance.
+- **Public share and review links are built from an allowlist**, so pasted source text, slide notes and private
+  brand settings never leave the account. Add a field to a slide and the typecheck fails until someone decides
+  whether it is public.
+- **A customer's own AI keys are stored encrypted** and only ever shown back as their last four characters.
+
+Built with Claude Code, five weeks from first commit to open beta: 399 shipped changes and 3,015 automated tests,
+with separate staging, customer and studio deployments. The product code is private; the
+[website's code](https://github.com/AndrewAvery7/briopost-website) is public. [Join the beta at briopost.com](https://briopost.com).
 
 ### [PromptSpend](https://github.com/AndrewAvery7/promptspend) — LLM pricing that shows its work
 
 Every LLM cost calculator on the web is a snapshot: someone hard-codes a dozen prices and within
 months the premise is wrong. PromptSpend is built the other way round — **the pipeline is the product.**
-Every morning a GitHub Action re-checks 81 models across 12 providers, merges sources under an explicit
-trust order, and a run that loses a source or would shrink the catalogue publishes nothing and fails loudly.
+Every morning a GitHub Action re-checks 130-plus models across 16 providers, merges sources under an explicit
+trust order, and a run that loses a source or would shrink the catalog publishes nothing and fails loudly.
 
 The differentiator is provenance, not breadth. Competitors advertise more models. Here every price carries
 the vendor page it was read from and the date it was read, and prices two sources disagree about are
-**marked rather than quietly resolved**. Most of the catalogue has been read against a vendor's own page; the
-rest stay labelled as feed-sourced, because using an aggregator to close that gap would launder a third
+**marked rather than quietly resolved**. Most of the catalog has been read against a vendor's own page; the
+rest stay labeled as feed-sourced, because using an aggregator to close that gap would launder a third
 party's number into a first-party claim.
 
 Answers in five places — [the site](https://promptspend.com), including a Receipt you paste into an existing AI
@@ -57,9 +77,9 @@ conversation for a one-response cost audit; free native apps for
 that price a pasted conversation on the device; a keyless CORS-open API with an OpenAPI 3.1 description; an MCP
 server on [npm](https://www.npmjs.com/package/@promptspend/mcp) so a coding agent gets the same figures with the same paperwork; and a VS Code extension ([Open VSX](https://open-vsx.org/extension/promptspend/promptspend)) that
 annotates a model id inline with its rate and the date it was last confirmed. Price changes arrive by Atom feed,
-browser push or double-opt-in email, and the catalogue's own change history is what the
+browser push or double-opt-in email, and the catalog's own change history is what the
 [August 2026 Price Movement Report](https://promptspend.com/writing/2026-08-price-movement-report/) is written from.
-1,380 automated tests, 188 of them in a real browser across four viewports, axe auditing
+2,183 automated tests, 488 of them in a real browser across four viewports, axe auditing
 at WCAG 2.1 A/AA. No accounts, no analytics, no cookies.
 
 https://github.com/user-attachments/assets/8ddf3e53-2a97-4d86-ac93-d09507c387de
@@ -88,8 +108,9 @@ A desktop launcher does the same without spending a Claude token, which matters 
 
 The Windows false-failure diagnosis above was submitted upstream as
 [codex-plugin-cc#551](https://github.com/openai/codex-plugin-cc/pull/551): a 19-line fix, unit-tested, verified
-against a real Windows 11 ledger. It was closed without review after the repository went quiet;
-the bug is still there, now tracked upstream as [issue #618](https://github.com/openai/codex-plugin-cc/issues/618).
+against a real Windows 11 ledger. I withdrew it because a broader contributor patch,
+[#469](https://github.com/openai/codex-plugin-cc/pull/469), already covered both defects. As of 30 November 2026 no fix
+has been merged and the bug is still tracked upstream as [issue #618](https://github.com/openai/codex-plugin-cc/issues/618).
 The fix ships here instead — this kit detects the imported thread directly in Codex's state database, because
 it trusts the evidence rather than the success message.
 
@@ -100,7 +121,7 @@ it trusts the evidence rather than the success message.
 An operations system for a real job search. Twice a day it reads the job-alert emails I already receive, applies the
 hard rules in deterministic code, researches every survivor back to the employer's own posting, scores fit from
 evidence it quotes, and — only when asked — drafts an application package. A separate agent checks every claim in it
-against an untouched master résumé, and a line the record cannot support is held back. It never submits
+against an untouched master resume, and a line the record cannot support is held back. It never submits
 anything on its own. The repository is the public half of the live system: the agents' instruction files, the screener
 and claims checker (deliberately code, not AI), runnable examples with a fictional candidate, and the guardrails.
 Its first three days of run reports are published, re-added by hand because a model wrote them. Standard library only,
@@ -130,19 +151,20 @@ Fifteen years of running operations where being wrong is expensive, which is whe
 - Served on the executive leadership team accountable for NRG's **M&A divestiture**, which unified the operating model and consolidated cross-functional teams.
 - Redesigned customer engagement at Direct Energy: **retention +11%**, revenue **+$100K in the first month**.
 
-Currently Senior Manager, Business Performance &amp; Strategic Initiatives at NRG Energy (Fortune 150), running
-the strategic-initiative portfolio for a multi-segment retail energy and home-protection P&amp;L, working with the
-C-suite on prioritization, capital allocation and performance reporting — and expanding that remit into
-evaluating generative-AI use cases against ROI, accuracy and risk criteria.
+Most recently Senior Manager, Business Performance &amp; Strategic Initiatives at NRG Energy (Fortune 150), January 2021
+to April 2026: ran the strategic-initiative portfolio for a multi-segment retail energy and home-protection P&amp;L,
+working with the C-suite on prioritization, capital allocation and performance reporting. Full-time on applied AI
+since April 2026.
 
 ## Now
 
 Post-graduate **AI &amp; Machine Learning: Business Applications** at UT Austin (McCombs), in progress — four graded
 builds spanning multi-agent automation, RAG document analysis, predictive-maintenance networks and clinical
-decision support. The first build, a wind-turbine drivetrain-fault classifier, is complete, and a program hackathon
-on restaurant revenue, built with Claude Cowork, placed 7th of 53; both are written up in full at
-[averyresume.com/mccombs.html](https://averyresume.com/mccombs.html). Executive education in AI strategy at **UC Berkeley (Haas)**. 19 AI certifications alongside
-CSM, CAL-E and CPP.
+decision support. Builds 1 and 2 are complete: a wind-turbine drivetrain fault classifier, and a RAG research
+assistant over financial news, stock prices and SEC filings. A program hackathon on restaurant revenue, built with
+Claude Cowork, placed 6th of 53. All three are written up in full at
+[averyresume.com/mccombs.html](https://averyresume.com/mccombs.html). Executive education in AI strategy at **UC Berkeley (Haas)**. 28 credentials,
+21 of them in AI, alongside CSM, CAL-E and CPP.
 
 Ships code daily with Claude Code and Cursor, with evidence-based judgment about where LLM-assisted
 development helps and where it does not — evidenced by the repositories above rather than asserted.
