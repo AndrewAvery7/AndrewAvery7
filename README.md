@@ -131,7 +131,9 @@ and claims checker (deliberately code, not AI), runnable examples with a fiction
 Its first three days of run reports are published, re-added by hand because a model wrote them. Standard library only,
 MIT, [citable](https://doi.org/10.5281/zenodo.23090642). [Live demo and write-up](https://averyresume.com/system/).
 
-▶ [Watch the 93-second film](https://github.com/AndrewAvery7/ground-truth/blob/main/media/ground-truth-film.mp4)
+https://github.com/user-attachments/assets/4bde2762-5ab8-4a6b-86f3-82ab59e27a66
+
+<sub><i>93 seconds — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
 ### [Vialmetry](https://vialmetry.app) — a logbook that shows its arithmetic
 
