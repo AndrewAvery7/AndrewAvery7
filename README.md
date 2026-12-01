@@ -58,7 +58,7 @@ Built with Claude Code, five weeks from first commit to open beta: 399 shipped c
 with separate staging, customer and studio deployments. The product code is private; the
 [website's code](https://github.com/AndrewAvery7/briopost-website) is public. [Join the beta at briopost.com](https://briopost.com).
 
-https://github.com/user-attachments/assets/4fb82b92-3151-4bcf-83e5-13043de32736
+https://github.com/user-attachments/assets/0b7d7b5f-ba04-4be9-abdb-632e75be6504
 
 <sub><i>2 minutes 35 — the film from briopost.com. Press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
@@ -86,7 +86,7 @@ browser push or double-opt-in email, and the catalog's own change history is wha
 2,183 automated tests, 488 of them in a real browser across four viewports, axe auditing
 at WCAG 2.1 A/AA. No accounts, no analytics, no cookies.
 
-https://github.com/user-attachments/assets/91a69f1f-56be-4776-bdb0-013ff06909e1
+https://github.com/user-attachments/assets/881c77a4-05d4-4df0-9ca3-d63861238c1d
 
 <sub><i>2 minutes 9 — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
@@ -102,7 +102,7 @@ Image-only PDFs measure 0–40 characters per page; real text PDFs measure 650�
 with vision instead. 41 tests, twelve formats, CI across Windows, macOS and Linux on Python 3.10 and 3.12.
 No OCR, no server, no telemetry.
 
-https://github.com/user-attachments/assets/54632b7c-e3f7-45dc-831c-6f6686c39a21
+https://github.com/user-attachments/assets/7bafcbea-fff1-45b6-a8bf-1df4524a4826
 
 <sub><i>1 minute 17 — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
@@ -120,7 +120,7 @@ has been merged and the bug is still tracked upstream as [issue #618](https://gi
 The fix ships here instead — this kit detects the imported thread directly in Codex's state database, because
 it trusts the evidence rather than the success message.
 
-https://github.com/user-attachments/assets/d8f71509-8086-488a-800e-56cf5097aba0
+https://github.com/user-attachments/assets/f87925d1-722b-443e-b3a1-8aaefdc36353
 
 <sub><i>67 seconds — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
@@ -135,7 +135,7 @@ and claims checker (deliberately code, not AI), runnable examples with a fiction
 Its first three days of run reports are published, re-added by hand because a model wrote them. Standard library only,
 MIT, [citable](https://doi.org/10.5281/zenodo.23090642). [Live demo and write-up](https://averyresume.com/system/).
 
-https://github.com/user-attachments/assets/166db4f3-5370-4da9-b9ec-74819e676ce6
+https://github.com/user-attachments/assets/c0d933e1-5001-4b5d-bfcb-eb3ae8ed94b8
 
 <sub><i>94 seconds — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
@@ -147,7 +147,7 @@ never recommends a dose — it calculates and records. Native apps for
 [iPhone and iPad](https://apps.apple.com/app/id6814296316) and
 [Android](https://play.google.com/store/apps/details?id=com.crestwoodholdings.vialmetry).
 
-https://github.com/user-attachments/assets/0749341a-e30b-4eea-930f-dea76edf9dd3
+https://github.com/user-attachments/assets/cea94039-0271-4980-81af-7ae2af67ec15
 
 <sub><i>61 seconds — the tour from vialmetry.app. Press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
