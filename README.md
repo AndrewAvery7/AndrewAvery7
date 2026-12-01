@@ -58,6 +58,10 @@ Built with Claude Code, five weeks from first commit to open beta: 399 shipped c
 with separate staging, customer and studio deployments. The product code is private; the
 [website's code](https://github.com/AndrewAvery7/briopost-website) is public. [Join the beta at briopost.com](https://briopost.com).
 
+https://github.com/user-attachments/assets/4fb82b92-3151-4bcf-83e5-13043de32736
+
+<sub><i>2 minutes 35 — the film from briopost.com. Press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
+
 ### [PromptSpend](https://github.com/AndrewAvery7/promptspend) — LLM pricing that shows its work
 
 Every LLM cost calculator on the web is a snapshot: someone hard-codes a dozen prices and within
