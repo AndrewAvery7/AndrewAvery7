@@ -86,9 +86,9 @@ browser push or double-opt-in email, and the catalog's own change history is wha
 2,183 automated tests, 488 of them in a real browser across four viewports, axe auditing
 at WCAG 2.1 A/AA. No accounts, no analytics, no cookies.
 
-https://github.com/user-attachments/assets/8ddf3e53-2a97-4d86-ac93-d09507c387de
+https://github.com/user-attachments/assets/91a69f1f-56be-4776-bdb0-013ff06909e1
 
-<sub><i>2 minutes 8 — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
+<sub><i>2 minutes 9 — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
 ### [claude-markitdown-hook](https://github.com/AndrewAvery7/claude-markitdown-hook) — cheap, honest document ingestion
 
@@ -102,7 +102,9 @@ Image-only PDFs measure 0–40 characters per page; real text PDFs measure 650�
 with vision instead. 41 tests, twelve formats, CI across Windows, macOS and Linux on Python 3.10 and 3.12.
 No OCR, no server, no telemetry.
 
-▶ [Watch the 1:15 video](https://github.com/user-attachments/assets/6f91aabe-1deb-48e5-9eb1-2fd7875efa52)
+https://github.com/user-attachments/assets/54632b7c-e3f7-45dc-831c-6f6686c39a21
+
+<sub><i>1 minute 17 — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
 ### [claude-codex-bridge](https://github.com/AndrewAvery7/claude-codex-bridge) — hand a live session to another model
 
@@ -118,7 +120,9 @@ has been merged and the bug is still tracked upstream as [issue #618](https://gi
 The fix ships here instead — this kit detects the imported thread directly in Codex's state database, because
 it trusts the evidence rather than the success message.
 
-▶ [Watch the 1:05 video](https://github.com/user-attachments/assets/f65f9868-c238-43d4-b97b-545606996cd3)
+https://github.com/user-attachments/assets/d8f71509-8086-488a-800e-56cf5097aba0
+
+<sub><i>67 seconds — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
 ### [Ground Truth](https://github.com/AndrewAvery7/ground-truth) — a job search that reads everything and lies about nothing
 
@@ -131,9 +135,9 @@ and claims checker (deliberately code, not AI), runnable examples with a fiction
 Its first three days of run reports are published, re-added by hand because a model wrote them. Standard library only,
 MIT, [citable](https://doi.org/10.5281/zenodo.23090642). [Live demo and write-up](https://averyresume.com/system/).
 
-https://github.com/user-attachments/assets/4bde2762-5ab8-4a6b-86f3-82ab59e27a66
+https://github.com/user-attachments/assets/166db4f3-5370-4da9-b9ec-74819e676ce6
 
-<sub><i>93 seconds — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
+<sub><i>94 seconds — press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
 ### [Vialmetry](https://vialmetry.app) — a logbook that shows its arithmetic
 
@@ -143,7 +147,9 @@ never recommends a dose — it calculates and records. Native apps for
 [iPhone and iPad](https://apps.apple.com/app/id6814296316) and
 [Android](https://play.google.com/store/apps/details?id=com.crestwoodholdings.vialmetry).
 
-▶ [Watch the one-minute tour](https://vialmetry.app/#film)
+https://github.com/user-attachments/assets/0749341a-e30b-4eea-930f-dea76edf9dd3
+
+<sub><i>61 seconds — the tour from vialmetry.app. Press play, and hit 🔊 to unmute (GitHub starts videos silent).</i></sub>
 
 ---
 
