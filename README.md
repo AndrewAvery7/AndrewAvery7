@@ -178,7 +178,7 @@ Claude Cowork, placed 6th of 53. All three are written up in full at
 [averyresume.com/mccombs.html](https://averyresume.com/mccombs.html). Executive education in AI strategy at **UC Berkeley (Haas)**. 28 credentials,
 21 of them in AI, alongside CSM, CAL-E and CPP.
 
-Ships code daily with Claude Code and Cursor, with evidence-based judgment about where LLM-assisted
+Ships code daily with Claude Code and Grok Build, with evidence-based judgment about where LLM-assisted
 development helps and where it does not — evidenced by the repositories above rather than asserted.
 
 ---
