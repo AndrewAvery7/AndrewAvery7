@@ -55,8 +55,8 @@ visible, deliberate step.
 - **A customer's own AI keys are stored encrypted** and only ever shown back as their last four characters.
 
 Built with Claude Code, five weeks from first commit to open beta: 399 shipped changes and 3,015 automated tests,
-with separate staging, customer and studio deployments. The product code is private; the
-[website's code](https://github.com/AndrewAvery7/briopost-website) is public. [Join the beta at briopost.com](https://briopost.com).
+with separate staging, customer and studio deployments. The code is private.
+[Join the beta at briopost.com](https://briopost.com).
 
 https://github.com/user-attachments/assets/0b7d7b5f-ba04-4be9-abdb-632e75be6504
 
